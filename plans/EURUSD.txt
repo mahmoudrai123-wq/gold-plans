@@ -1,0 +1,2 @@
+# Daily EUR/USD plan lines for the MT5 Daily plan EA. One line per day, newest at the bottom. Technical analysis only. Not financial advice.
+2026-12-21;sell,1.0715,1.0725,1.0755,1.0670,1.0645,rej;sell,1.0660,1.0665,1.0690,1.0630,1.0602,rej,after<1.0660
