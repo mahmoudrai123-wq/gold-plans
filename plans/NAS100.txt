@@ -1,3 +1,4 @@
 # Daily Nasdaq 100 (NAS100) plan lines for the MT5 Daily plan EA. One line per day, newest at the bottom. Technical analysis only. Not financial advice.
 2026-12-22;buy,27680,27720,27600,27900,28000,rej;sell,28080,28120,28180,27920,27840,close<28060,half
 2026-12-23;buy,27300,27350,27200,27560,27700,rej;sell,27880,27920,27980,27700,27600,close<27860,half
+2026-12-24;buy,27650,27700,27540,27950,28050,rej;sell,28150,28200,28260,27950,27880,close<28130,half
